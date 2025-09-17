@@ -1,0 +1,72 @@
+/* Centered header */
+header {
+  display: flex;
+  flex-direction: column;  /* stack h1 + nav */
+  align-items: center;     /* center horizontally */
+  justify-content: center; /* center vertically if height is set */
+  padding: 2rem;
+  text-align: center;
+  background-color: #f2f2f2;
+  border-bottom: 1px solid #ddd;
+  width: 100%;
+}
+
+header nav {
+  margin-top: 0.5rem;
+}
+
+header nav a {
+  margin: 0 0.5rem;
+}
+
+/* Sections spacing */
+section {
+  padding: 2rem 1rem;
+  max-width: 800px;
+  margin: auto;
+}
+
+/* Blog posts */
+section#blog article {
+  background: #fff;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* Footer styling */
+footer {
+  text-align: center;
+  background: #f2f2f2;
+  padding: 1rem;
+  border-top: 1px solid #ddd;
+  width: 100%;
+}
+
+/* Logo animation (if needed) */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+  text-align: center;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
